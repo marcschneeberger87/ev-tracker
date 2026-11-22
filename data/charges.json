@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "1795358909974",
+      "date": "2026-11-22",
+      "station": "Migrolino Wynau",
+      "type": "DC",
+      "kwh": 9.73,
+      "cost": 5.35,
+      "socStart": 14,
+      "socEnd": 39,
+      "km": 11213
+    },
+    {
       "id": "1795187426169",
       "date": "2026-11-20",
       "station": "Flyer Huttwil",
